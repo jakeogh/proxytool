@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "proxytool"
-version = "1!0.0.1798138347"
+version = "1!0.0.1798138375"
 description = "common proxy functions"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
@@ -13,7 +13,7 @@ dependencies = [
     "click",
     "asserttool @ git+https://github.com/jakeogh/asserttool@c1ff858e2c8d3de959747650934f48bfbe98777d",
     "click-auto-help @ git+https://github.com/jakeogh/click-auto-help@3bddf633cb62ada70968ac16aea5a6c484e6459b",
-    "clicktool @ git+https://github.com/jakeogh/clicktool@9a6c4d309734ffa9b4b745524a54412df9560ec4",
+    "clicktool @ git+https://github.com/jakeogh/clicktool@29ffc669e3c2404ac5ad15315ddcb7735c1a8dad",
 ]
 license = "ISC"
 requires-python = ">=3.12"
